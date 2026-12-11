@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yes or No Tarot Chart: all 78 cards, upright and reversed meanings (free)</title>
+<meta name="description" content="Yes or no tarot cheat sheet for all 78 cards: the yes, no or maybe leaning of each card, with upright and reversed keywords. Search a card or draw one at random in your browser.">
+<link rel="canonical" href="https://ricco020.github.io/yes-or-no-tarot-chart/">
+<style>
+:root{--ink:#1d1533;--paper:#f4efe6;--acc:#8a5a00;--line:#ddd2bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,serif}
+.wrap{max-width:900px;margin:0 auto;padding:26px 16px 60px}
+h1{font:800 clamp(28px,6vw,46px)/1.08 Georgia,serif;margin:8px 0}
+h1 em{color:var(--acc);font-style:normal}
+.card{background:#fffcf6;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:16px;margin:20px 0;overflow-x:auto}
+input,select,button{font:600 16px monospace;padding:6px;border:2px solid var(--ink);background:#fff}
+button{background:var(--ink);color:#fff;cursor:pointer}
+table{border-collapse:collapse;width:100%;font:14px/1.4 Georgia,serif}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+tr.y .v{color:#2d6a2d;font-weight:700} tr.n .v{color:#a12a2a;font-weight:700} tr.m .v{color:var(--acc);font-weight:700}
+#draw{font:700 22px Georgia,serif;margin-top:10px}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:28px;background:#fff7e6}
+.app a{color:var(--acc);font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p style="font:600 13px monospace;letter-spacing:.08em">FREE CHART · 78 CARDS · RUNS IN YOUR BROWSER</p>
+<h1>Yes or no? <em>Every tarot card</em> in one chart.</h1>
+<p>In a yes or no reading you draw one card and read its leaning. This chart gives the usual leaning of each of the 78 Rider-Waite-Smith cards when it lands upright: 45 lean yes, 14 lean no and 19 say maybe (wait, or the answer depends on you). Many readers weaken the answer when a card is reversed, so the reversed keywords are listed too.</p>
+<section class="card">
+<p><button id="go">Draw one card</button> <span id="draw"></span></p>
+<p><input id="q" placeholder="Search a card (e.g. tower, cups)" style="width:260px">
+<select id="f"><option value="">All leanings</option><option value="y">Yes</option><option value="n">No</option><option value="m">Maybe</option></select></p>
+<table><thead><tr><th>Card</th><th>Leaning</th><th>Upright</th><th>Reversed</th></tr></thead><tbody id="tb">
+<tr class="y" data-n="the fool"><td>The Fool</td><td class="v">Yes</td><td>New beginnings, spontaneity, free spirit</td><td>Recklessness, hesitation, naivety</td></tr>
+<tr class="y" data-n="the magician"><td>The Magician</td><td class="v">Yes</td><td>Willpower, skill, manifestation</td><td>Manipulation, wasted talent, illusion</td></tr>
+<tr class="m" data-n="the high priestess"><td>The High Priestess</td><td class="v">Maybe</td><td>Intuition, mystery, inner voice</td><td>Secrets, disconnection, silence</td></tr>
+<tr class="y" data-n="the empress"><td>The Empress</td><td class="v">Yes</td><td>Abundance, nurturing, creativity</td><td>Dependence, blockage, emptiness</td></tr>
+<tr class="y" data-n="the emperor"><td>The Emperor</td><td class="v">Yes</td><td>Authority, structure, stability</td><td>Control, rigidity, domination</td></tr>
+<tr class="m" data-n="the hierophant"><td>The Hierophant</td><td class="v">Maybe</td><td>Tradition, guidance, belief</td><td>Rebellion, dogma, conformity</td></tr>
+<tr class="y" data-n="the lovers"><td>The Lovers</td><td class="v">Yes</td><td>Union, choices, harmony</td><td>Disharmony, imbalance, temptation</td></tr>
+<tr class="y" data-n="the chariot"><td>The Chariot</td><td class="v">Yes</td><td>Determination, victory, control</td><td>Loss of direction, aggression, delay</td></tr>
+<tr class="y" data-n="strength"><td>Strength</td><td class="v">Yes</td><td>Courage, patience, gentle power</td><td>Self-doubt, weakness, raw force</td></tr>
+<tr class="m" data-n="the hermit"><td>The Hermit</td><td class="v">Maybe</td><td>Reflection, solitude, inner guidance</td><td>Isolation, loneliness, withdrawal</td></tr>
+<tr class="y" data-n="wheel of fortune"><td>Wheel of Fortune</td><td class="v">Yes</td><td>Cycles, luck, turning point</td><td>Bad luck, resistance, upheaval</td></tr>
+<tr class="m" data-n="justice"><td>Justice</td><td class="v">Maybe</td><td>Fairness, truth, accountability</td><td>Injustice, dishonesty, imbalance</td></tr>
+<tr class="m" data-n="the hanged man"><td>The Hanged Man</td><td class="v">Maybe</td><td>Surrender, new perspective, pause</td><td>Stalling, resistance, sacrifice</td></tr>
+<tr class="n" data-n="death"><td>Death</td><td class="v">No</td><td>Endings, transformation, release</td><td>Clinging, stagnation, fear of change</td></tr>
+<tr class="y" data-n="temperance"><td>Temperance</td><td class="v">Yes</td><td>Balance, patience, moderation</td><td>Excess, imbalance, haste</td></tr>
+<tr class="n" data-n="the devil"><td>The Devil</td><td class="v">No</td><td>Attachment, temptation, shadow</td><td>Release, freedom, awareness</td></tr>
+<tr class="n" data-n="the tower"><td>The Tower</td><td class="v">No</td><td>Sudden change, upheaval, awakening</td><td>Averted disaster, fear, delay</td></tr>
+<tr class="y" data-n="the star"><td>The Star</td><td class="v">Yes</td><td>Hope, healing, inspiration</td><td>Doubt, despair, disconnection</td></tr>
+<tr class="n" data-n="the moon"><td>The Moon</td><td class="v">No</td><td>Illusion, intuition, the unknown</td><td>Clarity, release of fear, truth</td></tr>
+<tr class="y" data-n="the sun"><td>The Sun</td><td class="v">Yes</td><td>Joy, success, vitality</td><td>Temporary gloom, delay, ego</td></tr>
+<tr class="y" data-n="judgement"><td>Judgement</td><td class="v">Yes</td><td>Awakening, reckoning, renewal</td><td>Self-doubt, avoidance, regret</td></tr>
+<tr class="y" data-n="the world"><td>The World</td><td class="v">Yes</td><td>Completion, fulfillment, wholeness</td><td>Incompletion, delay, shortcut</td></tr>
+<tr class="y" data-n="ace of wands"><td>Ace of Wands</td><td class="v">Yes</td><td>Inspiration, spark, new venture</td><td>Delay, hesitation, lost spark</td></tr>
+<tr class="y" data-n="two of wands"><td>Two of Wands</td><td class="v">Yes</td><td>Planning, vision, decisions</td><td>Fear of change, playing safe, indecision</td></tr>
+<tr class="y" data-n="three of wands"><td>Three of Wands</td><td class="v">Yes</td><td>Expansion, foresight, progress</td><td>Delays, setbacks, narrow view</td></tr>
+<tr class="y" data-n="four of wands"><td>Four of Wands</td><td class="v">Yes</td><td>Celebration, harmony, home</td><td>Instability, tension, discord</td></tr>
+<tr class="m" data-n="five of wands"><td>Five of Wands</td><td class="v">Maybe</td><td>Conflict, competition, tension</td><td>Avoidance, resolution, harmony</td></tr>
+<tr class="y" data-n="six of wands"><td>Six of Wands</td><td class="v">Yes</td><td>Victory, recognition, confidence</td><td>Ego, fall from grace, doubt</td></tr>
+<tr class="m" data-n="seven of wands"><td>Seven of Wands</td><td class="v">Maybe</td><td>Defense, perseverance, courage</td><td>Overwhelm, giving up, exposure</td></tr>
+<tr class="y" data-n="eight of wands"><td>Eight of Wands</td><td class="v">Yes</td><td>Momentum, speed, news</td><td>Delays, scattered energy, waiting</td></tr>
+<tr class="m" data-n="nine of wands"><td>Nine of Wands</td><td class="v">Maybe</td><td>Resilience, persistence, boundaries</td><td>Exhaustion, defensiveness, paranoia</td></tr>
+<tr class="n" data-n="ten of wands"><td>Ten of Wands</td><td class="v">No</td><td>Burden, responsibility, hard work</td><td>Overload, release, delegation</td></tr>
+<tr class="y" data-n="page of wands"><td>Page of Wands</td><td class="v">Yes</td><td>Curiosity, enthusiasm, discovery</td><td>Aimlessness, delays, restlessness</td></tr>
+<tr class="y" data-n="knight of wands"><td>Knight of Wands</td><td class="v">Yes</td><td>Passion, action, adventure</td><td>Impulsiveness, haste, recklessness</td></tr>
+<tr class="y" data-n="queen of wands"><td>Queen of Wands</td><td class="v">Yes</td><td>Confidence, warmth, magnetism</td><td>Insecurity, jealousy, demanding</td></tr>
+<tr class="y" data-n="king of wands"><td>King of Wands</td><td class="v">Yes</td><td>Vision, leadership, boldness</td><td>Impulsiveness, arrogance, ruthlessness</td></tr>
+<tr class="y" data-n="ace of cups"><td>Ace of Cups</td><td class="v">Yes</td><td>Love, new feelings, compassion</td><td>Blocked emotion, emptiness, sadness</td></tr>
+<tr class="y" data-n="two of cups"><td>Two of Cups</td><td class="v">Yes</td><td>Partnership, connection, attraction</td><td>Imbalance, breakup, tension</td></tr>
+<tr class="y" data-n="three of cups"><td>Three of Cups</td><td class="v">Yes</td><td>Friendship, celebration, community</td><td>Overindulgence, gossip, isolation</td></tr>
+<tr class="n" data-n="four of cups"><td>Four of Cups</td><td class="v">No</td><td>Apathy, contemplation, reevaluation</td><td>Awareness, acceptance, new interest</td></tr>
+<tr class="n" data-n="five of cups"><td>Five of Cups</td><td class="v">No</td><td>Loss, grief, disappointment</td><td>Acceptance, moving on, forgiveness</td></tr>
+<tr class="y" data-n="six of cups"><td>Six of Cups</td><td class="v">Yes</td><td>Nostalgia, memories, innocence</td><td>Living in the past, naivety, stuck</td></tr>
+<tr class="m" data-n="seven of cups"><td>Seven of Cups</td><td class="v">Maybe</td><td>Choices, imagination, illusion</td><td>Clarity, focus, reality check</td></tr>
+<tr class="m" data-n="eight of cups"><td>Eight of Cups</td><td class="v">Maybe</td><td>Walking away, seeking, transition</td><td>Fear of change, aimlessness, drifting</td></tr>
+<tr class="y" data-n="nine of cups"><td>Nine of Cups</td><td class="v">Yes</td><td>Contentment, satisfaction, wishes</td><td>Complacency, excess, unfulfilled</td></tr>
+<tr class="y" data-n="ten of cups"><td>Ten of Cups</td><td class="v">Yes</td><td>Harmony, family, lasting joy</td><td>Broken home, disconnection, strife</td></tr>
+<tr class="y" data-n="page of cups"><td>Page of Cups</td><td class="v">Yes</td><td>Intuition, tenderness, new feelings</td><td>Emotional immaturity, moodiness, blocks</td></tr>
+<tr class="y" data-n="knight of cups"><td>Knight of Cups</td><td class="v">Yes</td><td>Romance, charm, following the heart</td><td>Moodiness, unrealistic, jealousy</td></tr>
+<tr class="y" data-n="queen of cups"><td>Queen of Cups</td><td class="v">Yes</td><td>Compassion, intuition, emotional depth</td><td>Overwhelm, insecurity, dependence</td></tr>
+<tr class="y" data-n="king of cups"><td>King of Cups</td><td class="v">Yes</td><td>Emotional balance, calm, diplomacy</td><td>Moodiness, manipulation, coldness</td></tr>
+<tr class="y" data-n="ace of swords"><td>Ace of Swords</td><td class="v">Yes</td><td>Clarity, truth, breakthrough</td><td>Confusion, misuse, chaos</td></tr>
+<tr class="m" data-n="two of swords"><td>Two of Swords</td><td class="v">Maybe</td><td>Stalemate, tough choice, indecision</td><td>Indecision, confusion, released tension</td></tr>
+<tr class="n" data-n="three of swords"><td>Three of Swords</td><td class="v">No</td><td>Heartbreak, sorrow, painful truth</td><td>Recovery, forgiveness, releasing pain</td></tr>
+<tr class="m" data-n="four of swords"><td>Four of Swords</td><td class="v">Maybe</td><td>Rest, recovery, contemplation</td><td>Restlessness, burnout, stagnation</td></tr>
+<tr class="n" data-n="five of swords"><td>Five of Swords</td><td class="v">No</td><td>Conflict, tension, defeat</td><td>Reconciliation, making amends, release</td></tr>
+<tr class="m" data-n="six of swords"><td>Six of Swords</td><td class="v">Maybe</td><td>Transition, moving on, recovery</td><td>Resistance, unfinished business, stuck</td></tr>
+<tr class="n" data-n="seven of swords"><td>Seven of Swords</td><td class="v">No</td><td>Strategy, cunning, caution</td><td>Confession, conscience, exposure</td></tr>
+<tr class="n" data-n="eight of swords"><td>Eight of Swords</td><td class="v">No</td><td>Restriction, feeling trapped, fear</td><td>Release, new perspective, freedom</td></tr>
+<tr class="n" data-n="nine of swords"><td>Nine of Swords</td><td class="v">No</td><td>Anxiety, worry, sleepless nights</td><td>Hope, recovery, releasing fear</td></tr>
+<tr class="n" data-n="ten of swords"><td>Ten of Swords</td><td class="v">No</td><td>Painful ending, rock bottom, closure</td><td>Recovery, rising again, relief</td></tr>
+<tr class="m" data-n="page of swords"><td>Page of Swords</td><td class="v">Maybe</td><td>Curiosity, vigilance, new ideas</td><td>Deception, gossip, scattered thoughts</td></tr>
+<tr class="m" data-n="knight of swords"><td>Knight of Swords</td><td class="v">Maybe</td><td>Ambition, drive, decisive action</td><td>Impatience, recklessness, bluntness</td></tr>
+<tr class="m" data-n="queen of swords"><td>Queen of Swords</td><td class="v">Maybe</td><td>Clarity, independence, honest insight</td><td>Coldness, bitterness, harsh judgment</td></tr>
+<tr class="m" data-n="king of swords"><td>King of Swords</td><td class="v">Maybe</td><td>Authority, logic, intellectual power</td><td>Manipulation, tyranny, cold logic</td></tr>
+<tr class="y" data-n="ace of pentacles"><td>Ace of Pentacles</td><td class="v">Yes</td><td>Opportunity, prosperity, new venture</td><td>Lost chance, scarcity, delay</td></tr>
+<tr class="y" data-n="two of pentacles"><td>Two of Pentacles</td><td class="v">Yes</td><td>Balance, adaptability, juggling</td><td>Overwhelm, disorganization, imbalance</td></tr>
+<tr class="y" data-n="three of pentacles"><td>Three of Pentacles</td><td class="v">Yes</td><td>Teamwork, skill, collaboration</td><td>Discord, misalignment, lone effort</td></tr>
+<tr class="m" data-n="four of pentacles"><td>Four of Pentacles</td><td class="v">Maybe</td><td>Security, saving, control</td><td>Greed, clinging, letting go</td></tr>
+<tr class="n" data-n="five of pentacles"><td>Five of Pentacles</td><td class="v">No</td><td>Hardship, loss, insecurity</td><td>Recovery, support, hope returns</td></tr>
+<tr class="y" data-n="six of pentacles"><td>Six of Pentacles</td><td class="v">Yes</td><td>Generosity, giving, receiving</td><td>Strings attached, inequality, debt</td></tr>
+<tr class="m" data-n="seven of pentacles"><td>Seven of Pentacles</td><td class="v">Maybe</td><td>Patience, investment, long view</td><td>Impatience, poor return, wasted effort</td></tr>
+<tr class="y" data-n="eight of pentacles"><td>Eight of Pentacles</td><td class="v">Yes</td><td>Diligence, mastery, craftsmanship</td><td>Perfectionism, shortcuts, boredom</td></tr>
+<tr class="y" data-n="nine of pentacles"><td>Nine of Pentacles</td><td class="v">Yes</td><td>Abundance, self-reliance, luxury</td><td>Overinvestment, dependence, setback</td></tr>
+<tr class="y" data-n="ten of pentacles"><td>Ten of Pentacles</td><td class="v">Yes</td><td>Wealth, legacy, family security</td><td>Financial loss, instability, discord</td></tr>
+<tr class="y" data-n="page of pentacles"><td>Page of Pentacles</td><td class="v">Yes</td><td>Ambition, study, new opportunity</td><td>Procrastination, missed chance, laziness</td></tr>
+<tr class="y" data-n="knight of pentacles"><td>Knight of Pentacles</td><td class="v">Yes</td><td>Reliability, diligence, routine</td><td>Stagnation, boredom, dullness</td></tr>
+<tr class="y" data-n="queen of pentacles"><td>Queen of Pentacles</td><td class="v">Yes</td><td>Nurturing, practicality, comfort</td><td>Neglect, imbalance, self-doubt</td></tr>
+<tr class="y" data-n="king of pentacles"><td>King of Pentacles</td><td class="v">Yes</td><td>Abundance, security, leadership</td><td>Greed, materialism, stubbornness</td></tr>
+</tbody></table>
+</section>
+<h2>How to read it</h2>
+<p>Ask a closed question, shuffle, draw one card. Upright: take the leaning as it is. Reversed: many readers turn a yes into "not yet" and a no into a softer no. Maybe cards (the High Priestess, the Hermit, Justice, the Hanged Man) point to information you do not have yet. Tarot is a tool for reflection, not a prediction: for health, money or legal decisions, ask a professional.</p>
+<div class="app">
+<strong>Want to learn the cards instead of looking them up?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.tarot&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dyes-no-chart">Tarot Reading 2027: Daily Card</a> has Major Arcana lessons, the 78 meanings, a quiz, a daily card and yes or no readings. It works offline, with no AI, shows ads and has an optional paid upgrade.
+</div>
+</main>
+<script>
+const rows=[...document.querySelectorAll("#tb tr")],q=document.getElementById("q"),f=document.getElementById("f");
+function filt(){const s=q.value.toLowerCase().trim(),l=f.value;rows.forEach(r=>{r.style.display=(!s||r.dataset.n.includes(s))&&(!l||r.classList.contains(l))?"":"none"})}
+q.addEventListener("input",filt);f.addEventListener("change",filt);
+document.getElementById("go").onclick=()=>{const a=new Uint32Array(2);crypto.getRandomValues(a);const r=rows[a[0]%rows.length],rev=a[1]%2===1;
+document.getElementById("draw").textContent=r.cells[0].textContent+(rev?" (reversed)":"")+": "+r.cells[1].textContent+(rev?", softened":"")+". "+(rev?r.cells[3]:r.cells[2]).textContent};
+</script>
+</body>
+</html>
